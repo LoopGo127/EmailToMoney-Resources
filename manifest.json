@@ -1,4 +1,11 @@
 {
   "schema_version": 1,
-  "packages": {}
+  "packages": {
+    "us_zip5": {
+      "version": "us-zip5-74fd5a13fe20",
+      "url": "https://github.com/LoopGo127/EmailToMoney-Resources/releases/download/us-zip5-74fd5a13fe20/us_zip5-74fd5a13fe20.zip",
+      "size": 177933182,
+      "sha256": "8b8334cfa4027e3ece295330bd689fa2859ff178e36c097f3be96ab1a1570832"
+    }
+  }
 }
